@@ -1,0 +1,413 @@
+Animals
+Vertebrates
+Chordates
+Mammals
+Birds
+Fish
+Reptiles
+Amphibians
+Insects
+Arachnids
+Arthropods
+Crustaceans
+Mollusks
+Worms
+Baby animals
+Female animals
+Male animals
+Livestock
+Poultry
+Carnivores
+Dogs
+Designer dogs
+Herding dogs
+Working dogs
+Toy dogs
+Terriers
+Hunting dogs
+Spaniels
+Sighthounds
+Scenthounds
+Livestock guardian dogs
+Gun dogs
+Water dogs
+Retrievers
+Canids
+South American canids
+Foxes
+Wolves
+Cats
+Domestic cats
+Felids
+Panthers
+Horses
+Horse breeds
+Equids
+Cattle
+Bovines
+Pigs
+Sheep
+Goats
+Caprines
+Cervids
+Reindeers
+Antelopes
+Antilopine antelopes
+Alcelaphine antelopes
+Even-toed ungulates
+Odd-toed ungulates
+Camelids
+Rhinoceroses
+Elephants
+Hyraxes
+Dugongs and manatees
+Rodents
+Murids
+Cricetids
+Caviomorphs
+Phiomorphs
+Squirrels
+Rabbits
+Hares
+Lagomorphs
+Bats
+Mustelids
+Mephitids
+Procyonids
+Ursids
+Viverrids
+Herpestids
+Hyaenids
+Euplerids
+Pinnipeds
+Phocid seals
+Otariid seals
+Whales
+Cetaceans
+Delphinids
+Dolphins
+Primates
+Prosimians
+New World monkeys
+Old World monkeys
+Macaques
+Colobine monkeys
+Cercopithecin monkeys
+Monkeys
+Lesser apes
+Hominids
+Marsupials
+Macropods
+Dasyuromorphs
+Vombatiforms
+Bandicoots and bilbies
+Monotremes
+Soricomorphs
+Erinaceids
+African insectivores
+Armadillos
+Anteaters and sloths
+Pangolins
+Colugos
+Perching birds
+Fowls
+Chickens
+Columbids
+Ducks
+Dabbling ducks
+Mergansers
+Geese
+Swans
+Anatids
+Scolopacids
+True finches
+Parrots
+Cockatoos
+Warblers
+New World warblers
+Leaf warblers
+Rallids
+Muscicapids
+Corvids
+Corvoid birds
+Tubenose birds
+Owls
+Hummingbirds
+Woodpeckers
+Piciforms
+Shorebirds
+Falconids
+Tits
+Thrushes
+Tyrant flycatchers
+Plovers and lapwings
+Herons
+Gulls
+Birds of prey
+Eagles
+Suboscines
+Grouse
+Icterids
+Antshrikes
+Suliform birds
+Malaconotoid birds
+Meliphagoid birds
+Ovenbirds
+New World sparrows
+Weaver finches
+Weaverbirds
+Honeyeaters
+Ratites
+Auks
+Emberizids
+Cuckoos
+Kingfishers
+Seabirds
+Pipits and wagtails
+Vultures
+Penguins
+Terns
+Accipiters
+Tanagers
+Swallows
+Buteos
+Cranes (birds)
+Cardinalids
+Wrens
+Caprimulgiforms
+Shrikes
+Starlings
+Ibises and spoonbills
+Storks
+True sparrows
+Grebes
+Loons
+Coraciiforms
+Apodiforms
+Certhioid birds
+Laughingthrushes
+Otidimorph birds
+Cotingas
+Hoopoes and hornbills
+Kites (birds)
+Larks
+New World quails
+Gruiforms
+Old World orioles
+Australasian robins
+Cuckooshrikes and minivets
+Mimids
+Accentors
+Screamers
+Bulbuls
+Flamingos
+Freshwater birds
+Percoid fish
+Scorpaeniform fish
+Catfish
+Salmonids
+Sharks
+Carcharhiniform sharks
+Lamniform sharks
+Gadiforms
+Scombroids
+Leuciscine fish
+Cyprinids
+Carps
+Rays and skates
+Syngnathiform fish
+Flatfish
+Tetraodontiforms
+Jackfish
+Eels
+Herrings
+Characins
+Sparids
+Toothcarps
+Trachinoid fish
+Croakers
+Cichlids
+Wrasses
+Otocephalan fish
+Jawless fish
+Beloniform fish
+Lobe-finned fishes
+Serranids
+Perch and darters
+Gobies
+Zoarcoid fish
+Sunfish
+Anglerfish
+Acipenseriform fish
+Blennies
+Osteoglossomorph fish
+Smelts
+Aulopiform fish
+Holostean fish
+Placoderms
+Labroid fish
+Freshwater whitefish
+Suckers (fish)
+Atheriniform fish
+Stromateoid fish
+Acanthuroid fish
+Labyrinth fish
+Elopomorph fish
+Kyphosid fish
+Snappers
+Sebastids
+Gasterosteiform fish
+Lampriform fish
+Loaches
+Chimaeras (fish)
+Pikes (fish)
+Argentiniform fish
+Snakes
+Colubrid snakes
+Vipers
+Elapid snakes
+Boas
+Lizards
+Iguanoid lizards
+Anguimorph lizards
+Agamid lizards
+Lacertoid lizards
+Scincomorph lizards
+Geckos
+Turtles
+Emydid turtles
+Sea turtles
+Tortoises
+Crocodilians
+Frogs
+Anurans
+Toads
+Salamanders
+Newts
+Caecilians
+Dinosaurs
+Theropods
+Sauropods
+Ornithopods
+Pterosaurs
+Sauropterygians
+Ichthyosauromorphs
+Temnospondyls
+Bivalves
+Gastropods
+Snails
+Littorinimorphs
+Neogastropods
+Vetigastropods
+Nudibranchs
+Venerida order mollusks
+Oysters
+Cephalopods
+Squid
+Octopuses
+Ammonites
+Annelids
+Earthworms
+Nematodes
+Flatworms
+Sponges
+Cnidarians
+Hydrozoans
+Stony corals
+Soft corals
+Corals
+Sea anemones
+True jellyfish
+Ctenophores
+Sea cucumbers
+Echinoderms
+Sea urchins
+Brachiopods
+Bryozoans
+Crabs
+Decapods
+Anomurans
+Caridean shrimp
+Astacideans
+Amphipods
+Isopods
+Copepods
+Barnacles
+Branchiopods
+Trilobites
+Myriapods
+Spiders
+Araneoid spiders
+Mygalomorph spiders
+Dionychan spiders
+Scorpions
+Mites and ticks
+Ticks
+Moths
+Noctuoid moths
+Geometrid moths
+Pyraloid moths
+Tortricid moths
+Gelechioid moths
+Sphinx moths
+Saturniid moths
+Zygaenoid moths
+Butterflies
+Nymphalid butterflies
+Gossamer-winged butterflies
+Skippers
+Pierid butterflies
+Swallowtails
+Satyrine butterflies
+Limenitidine butterflies
+Danaine butterflies
+Beetles
+Scarabaeoids
+Weevils
+Chrysomeloid beetles
+Tenebrionoid beetles
+Adephagan beetles
+Elateroid beetles
+Bostrichiform beetles
+Staphylinoid beetles
+Dipterans
+Oestroid flies
+Tephritoid flies
+Bibionomorphs
+Culicomorphs
+Asilomorph flies
+Aschizan flies
+Muscoid flies
+Horseflies
+Mosquitoes
+Ants
+Myrmicine ants
+Bees
+Hymenopterans
+Chalcidoid wasps
+Sawflies and wood wasps
+Vespids
+True bugs
+Hemipterans
+Pentatomoid bugs
+Assassin bugs
+Scale insects
+Aphids
+Cicadas
+Crickets and grasshoppers
+Dragonflies and damselflies
+Libellulid dragonflies
+Damselflies
+Neuropterans
+Megalopterans
+Cockroaches
+Termites
+Mantids
+Stick insects
+Earwigs
+Fleas
+Lice
+Barklice
+Mayflies
+Stoneflies
+Caddis flies
