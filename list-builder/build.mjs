@@ -1,6 +1,6 @@
 // Downloads the English Wiktionary dump from the WordHashX release, then writes
 // adjectives.txt and surnames.txt next to this script.
-// Only spellings made purely of the letters A-Z are kept, with no capital after the first letter.
+// Only spellings of two or more letters A-Z are kept, with no capital after the first letter.
 // Run: bun list-builder/build.mjs
 import{createReadStream,createWriteStream,existsSync,writeFileSync}from'fs'
 import{createGunzip}from'zlib'
@@ -30,7 +30,7 @@ const adjectives=new Set,surnames=new Set
 
 for await(const l of createInterface({input:createReadStream(dump).pipe(createGunzip())})){
   const e=JSON.parse(l)
-  if(!/^[A-Za-z][a-z]*$/.test(e.word))continue
+  if(!/^[A-Za-z][a-z]+$/.test(e.word))continue
   if(e.pos=='adj')adjectives.add(e.word)
   if([e,...e.senses||[]].some(o=>o.categories?.some(c=>isSurname(c.name??c))))surnames.add(e.word)
 }

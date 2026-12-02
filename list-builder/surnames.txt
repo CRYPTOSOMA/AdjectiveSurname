@@ -13284,7 +13284,6 @@ Dziuba
 Dziurzynski
 Dzugan
 Dzus
-E
 Eachus
 Eacott
 Eaddy
@@ -33602,7 +33601,6 @@ Nymeyer
 Nyquist
 Nyro
 Nystrom
-O
 Oades
 Oakenfold
 Oakes
@@ -50750,7 +50748,6 @@ Wyton
 Wytrychowski
 Wyver
 Wywoda
-X
 Xavier
 Xayavong
 Xenakis
