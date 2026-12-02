@@ -1,6 +1,7 @@
 // Downloads the English Wiktionary dump from the WordHashX release, then writes
 // adjectives.txt and surnames.txt next to this script.
 // Only spellings of two or more letters A-Z are kept, with no capital after the first letter.
+// Capitalised spellings the dump tags as a demonym or nationality are left out.
 // Run: bun list-builder/build.mjs
 import{createReadStream,createWriteStream,existsSync,writeFileSync}from'fs'
 import{createGunzip}from'zlib'
@@ -26,16 +27,21 @@ for await(const c of createReadStream(dump))h.update(c)
 if(h.digest('hex')!=sha)throw Error('dump checksum mismatch')
 
 const isSurname=c=>/^English (.+ )?surnames$/.test(c)&&!c.includes('given names')
-const adjectives=new Set,surnames=new Set
+const isDemonym=c=>/^(Demonyms|Nationalities|[A-Z][a-z]+ demonyms|English informal demonyms)$/.test(c)
+const adjectives=new Set,surnames=new Set,demonyms=new Set
 
 for await(const l of createInterface({input:createReadStream(dump).pipe(createGunzip())})){
-  const e=JSON.parse(l)
-  if(!/^[A-Za-z][a-z]+$/.test(e.word))continue
-  if(e.pos=='adj')adjectives.add(e.word)
-  if([e,...e.senses||[]].some(o=>o.categories?.some(c=>isSurname(c.name??c))))surnames.add(e.word)
+  const e=JSON.parse(l),w=e.word
+  if(!/^[A-Za-z][a-z]+$/.test(w))continue
+  const cats=[e,...e.senses||[]].flatMap(o=>o.categories||[]).map(c=>c.name??c)
+  if(e.pos=='adj')adjectives.add(w)
+  if(cats.some(isSurname))surnames.add(w)
+  // The tag can sit on any entry of the spelling, so it is matched by spelling
+  if(w[0]<'a'&&cats.some(isDemonym))demonyms.add(w)
 }
 
 for(const[f,s]of Object.entries({adjectives,surnames})){
-  writeFileSync(`${dir}/${f}.txt`,[...s].sort().join('\n')+'\n')
-  console.log(s.size,f)
+  const ws=[...s].filter(w=>!demonyms.has(w)).sort()
+  writeFileSync(`${dir}/${f}.txt`,ws.join('\n')+'\n')
+  console.log(ws.length,f)
 }

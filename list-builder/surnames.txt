@@ -127,7 +127,6 @@ Abrey
 Abrigo
 Abrikosov
 Abrudan
-Abruzzese
 Absalon
 Absher
 Abshier
@@ -319,7 +318,6 @@ Afanador
 Affeldt
 Affleck
 Affolter
-Afghani
 Afolabi
 Africa
 Afshar
@@ -1127,7 +1125,6 @@ Angelier
 Angelillo
 Angeline
 Angelini
-Angelino
 Angell
 Angelle
 Angello
@@ -1327,7 +1324,6 @@ Arakcheyev
 Arakelian
 Arakelov
 Arakelyan
-Araki
 Aral
 Arambam
 Arambula
@@ -1899,7 +1895,6 @@ Augenstein
 Auger
 Aughton
 Augier
-Augsburger
 August
 Augusta
 Augustian
@@ -2314,7 +2309,6 @@ Baiz
 Baiza
 Baize
 Bajaj
-Bajan
 Bajorek
 Bajwa
 Bak
@@ -3665,7 +3659,6 @@ Benninger
 Benningfield
 Bennington
 Bennion
-Benny
 Beno
 Benois
 Benoist
@@ -4237,7 +4230,6 @@ Bilyeu
 Bilyk
 Bilynskyi
 Bilzerian
-Bim
 Bin
 Binch
 Binder
@@ -5071,7 +5063,6 @@ Bonkowski
 Bonneau
 Bonnell
 Bonnema
-Bonner
 Bonnet
 Bonnett
 Bonnette
@@ -5676,7 +5667,6 @@ Brandao
 Brandau
 Brandeis
 Brandel
-Brandenburger
 Brander
 Brandis
 Brandl
@@ -5868,7 +5858,6 @@ Brekke
 Breland
 Brelsford
 Brem
-Bremer
 Bremmer
 Bremner
 Bren
@@ -6506,7 +6495,6 @@ Budny
 Budreau
 Budry
 Budryk
-Budweiser
 Budwig
 Budworth
 Budz
@@ -7935,7 +7923,6 @@ Castruita
 Casvin
 Caswell
 Catala
-Catalan
 Catalanotto
 Cataldi
 Cataldo
@@ -8636,7 +8623,6 @@ Chima
 Chimal
 Chimenti
 Chimento
-Chin
 China
 Chinchilla
 Chinea
@@ -9223,7 +9209,6 @@ Coale
 Coales
 Coalson
 Coalton
-Coan
 Coard
 Coase
 Coat
@@ -10641,7 +10626,6 @@ Cuadros
 Cuartas
 Cuautle
 Cuba
-Cuban
 Cubbage
 Cubbison
 Cubero
@@ -11115,7 +11099,6 @@ Dandrea
 Dandridge
 Dandurand
 Dandy
-Dane
 Danehower
 Danek
 Danenberg
@@ -11165,7 +11148,6 @@ Dantzler
 Danvers
 Danzey
 Danzig
-Danziger
 Danzy
 Daoud
 Daoust
@@ -13914,7 +13896,6 @@ Emge
 Emhoff
 Emig
 Emigh
-Emilian
 Emiliano
 Emin
 Emler
@@ -14007,7 +13988,6 @@ Englehart
 Engleman
 Engler
 Englert
-English
 Englund
 Engman
 Engmann
@@ -15133,7 +15113,6 @@ Fieri
 Fiero
 Fierro
 Fife
-Fifer
 Fifield
 Fifita
 Figarol
@@ -15241,7 +15220,6 @@ Finlay
 Finlayson
 Finley
 Finlinson
-Finn
 Finnan
 Finnegan
 Finneghan
@@ -15430,7 +15408,6 @@ Fleischmann
 Fleisher
 Fleishman
 Fleites
-Fleming
 Flemister
 Flemmer
 Flemming
@@ -15969,7 +15946,6 @@ Freligh
 Fremantle
 Fremin
 Fremont
-French
 Freneau
 Frenette
 Frenkel
@@ -17084,7 +17060,6 @@ Gengler
 Genna
 Gennaro
 Geno
-Genovese
 Gens
 Gensel
 Gensing
@@ -17161,7 +17136,6 @@ Gerling
 Gerloff
 Germain
 Germaine
-German
 Germann
 Germanotta
 Germany
@@ -18406,7 +18380,6 @@ Greb
 Grebe
 Grecco
 Greear
-Greek
 Greeley
 Greely
 Green
@@ -20949,7 +20922,6 @@ Highet
 Highfield
 Highfill
 Highgate
-Highlander
 Highley
 Highmore
 Highsmith
@@ -21473,7 +21445,6 @@ Hollabaugh
 Holladay
 Hollan
 Holland
-Hollander
 Hollands
 Hollandsworth
 Hollar
@@ -22678,7 +22649,6 @@ Iribe
 Irick
 Irigoyen
 Irion
-Irish
 Irizarry
 Irlbeck
 Irmentraut
@@ -24197,7 +24167,6 @@ Kensinger
 Kensit
 Kensley
 Kent
-Kentish
 Kentner
 Kenton
 Kenworthy
@@ -25102,7 +25071,6 @@ Knezevic
 Knezevich
 Knibbs
 Knicely
-Knickerbocker
 Knieriem
 Knierim
 Knies
@@ -26849,7 +26817,6 @@ Latif
 Latifi
 Latimer
 Latimore
-Latin
 Latiner
 Latour
 Latourette
@@ -27891,7 +27858,6 @@ Linton
 Lintz
 Linville
 Linwood
-Linzer
 Linzey
 Linzy
 Liotta
@@ -28005,7 +27971,6 @@ Littman
 Litton
 Littrell
 Littrow
-Litvak
 Litvin
 Litvinenko
 Litvinov
@@ -28222,7 +28187,6 @@ Lomax
 Lomayestewa
 Lomayesva
 Lomba
-Lombard
 Lombardi
 Lombardo
 Lombera
@@ -29036,7 +29000,6 @@ Madrecha
 Madriaga
 Madrid
 Madril
-Madrilene
 Madruga
 Madry
 Madsen
@@ -29116,7 +29079,6 @@ Magro
 Magruder
 Maguire
 Magwood
-Magyar
 Mah
 Mahabir
 Mahadeo
@@ -29177,12 +29139,10 @@ Maina
 Mainam
 Maine
 Mainella
-Mainer
 Maines
 Mainor
 Mainville
 Mainwaring
-Mainzer
 Maiolo
 Maione
 Maiorana
@@ -31023,7 +30983,6 @@ Mikrut
 Mikula
 Mikulski
 Milam
-Milanese
 Milanowski
 Milaras
 Milas
@@ -31493,7 +31452,6 @@ Molden
 Moldenhauer
 Moldenke
 Molder
-Moldovan
 Mole
 Molenaar
 Molenda
@@ -32529,7 +32487,6 @@ Naish
 Naismith
 Naito
 Naituku
-Najafi
 Najar
 Najarian
 Najarro
@@ -33417,8 +33374,6 @@ Norland
 Norlander
 Norlin
 Norling
-Norman
-Normand
 Normandin
 Norment
 Normile
@@ -35625,7 +35580,6 @@ Piatt
 Piazza
 Piazzolla
 Picado
-Picard
 Picardi
 Picardo
 Picariello
@@ -36217,7 +36171,6 @@ Polatty
 Polchlopek
 Polcyn
 Poldauf
-Pole
 Polehala
 Polenske
 Poletti
@@ -38325,7 +38278,6 @@ Rhew
 Rhinard
 Rhind
 Rhinehart
-Rhinelander
 Rhinesmith
 Rhoad
 Rhoades
@@ -38996,7 +38948,6 @@ Romack
 Romagnoli
 Romain
 Romaine
-Roman
 Romandia
 Romanek
 Romanelli
@@ -39601,12 +39552,10 @@ Rusk
 Ruskell
 Ruskin
 Rusnak
-Russ
 Russaw
 Russel
 Russell
 Russi
-Russian
 Russiano
 Russkikh
 Russo
@@ -40446,7 +40395,6 @@ Sax
 Saxby
 Saxe
 Saxman
-Saxon
 Saxton
 Say
 Sayavong
@@ -41091,7 +41039,6 @@ Scorer
 Scoresby
 Scorsese
 Scorziello
-Scot
 Scotchman
 Scothern
 Scotland
@@ -41578,7 +41525,6 @@ Severtok
 Severtson
 Sevier
 Sevigny
-Sevillano
 Seville
 Sevortyan
 Sevy
@@ -42069,7 +42015,6 @@ Shipway
 Shira
 Shirah
 Shirakawa
-Shirazi
 Shire
 Shireman
 Shirer
@@ -45079,7 +45024,6 @@ Switala
 Switalla
 Switalski
 Swithinbank
-Switzer
 Swoap
 Swoboda
 Swofford
@@ -45479,7 +45423,6 @@ Tassinari
 Tasso
 Tassone
 Tata
-Tatar
 Tatasciore
 Tatchell
 Tate
@@ -45549,7 +45492,6 @@ Teachey
 Teachout
 Teaford
 Teagle
-Teague
 Teal
 Teale
 Teall
@@ -47260,7 +47202,6 @@ Turgenev
 Turi
 Turin
 Turing
-Turk
 Turkel
 Turkia
 Turkle
@@ -48276,7 +48217,6 @@ Vickery
 Vicknair
 Vickrey
 Vickroy
-Victorian
 Victoriano
 Victorino
 Victorio
@@ -49377,7 +49317,6 @@ Welp
 Welsby
 Welsch
 Welsford
-Welsh
 Welshans
 Welt
 Welte
