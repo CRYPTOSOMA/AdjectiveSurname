@@ -394,7 +394,6 @@ Agustin
 Agutter
 Agyeman
 Agyemang
-Ah Chee
 Ahamed
 Ahanthem
 Aharoni
@@ -520,9 +519,6 @@ Akther
 Akula
 Akutagawa
 Al
-Al Kanadi
-Al-Kanadi
-Al-Sayegh
 AlKanadi
 Alabi
 Aladesanmi
@@ -689,7 +685,6 @@ Alford
 Alfred
 Alfrey
 Alfven
-Alfvén
 Algarin
 Algeo
 Alger
@@ -1795,7 +1790,6 @@ Atabug
 Atalianis
 Atallah
 Atanacio
-Atatürk
 Atayde
 Atcheler
 Atcherley
@@ -1898,7 +1892,6 @@ Auelkhan
 Auer
 Auerbach
 Auernheimer
-Auf der Maur
 Aufiero
 Augar
 Augelli
@@ -2820,7 +2813,6 @@ Barrowe
 Barrueta
 Barry
 Barrymore
-Barrès
 Barsamian
 Barsanti
 Barsby
@@ -3000,7 +2992,6 @@ Bathke
 Bathla
 Batho
 Bathurst
-Bathé
 Batie
 Batish
 Batista
@@ -3595,7 +3586,6 @@ Bement
 Bemis
 Bemment
 Bemrose
-Ben-Gvir
 Bena
 Benak
 Benanti
@@ -4423,7 +4413,6 @@ Blaber
 Blaby
 Blachman
 Black
-Black Elk
 Blackadder
 Blackall
 Blackard
@@ -6204,8 +6193,6 @@ Bronson
 Bronstein
 Bronsteter
 Bronte
-Bronté
-Brontë
 Bronze
 Brook
 Brookbank
@@ -6420,8 +6407,6 @@ Bryson
 Bryyn
 Brzezinski
 Brzozowski
-Bréaud
-Brønsted
 Bua
 Bub
 Bubar
@@ -7050,8 +7035,6 @@ Bzdega
 Bzdek
 Bzdelik
 Bzeek
-Bézier
-Bézout
 Caamano
 Caba
 Cabacungan
@@ -8107,7 +8090,6 @@ Ceasar
 Cease
 Ceaser
 Ceausescu
-Ceaușescu
 Ceballo
 Ceballos
 Cebreros
@@ -8211,14 +8193,9 @@ Cessna
 Cestar
 Cestare
 Cestaro
-Cesàro
 Cetin
 Cetina
 Cevallos
-Ch'en
-Ch'i
-Ch'in
-Ch'ng
 Cha
 Chaban
 Chabane
@@ -8983,7 +8960,6 @@ Citrine
 Citrini
 Citro
 Citron
-Citroën
 Citty
 Ciulla
 Ciullo
@@ -10668,7 +10644,6 @@ Cuartas
 Cuautle
 Cuba
 Cuban
-Cubarsí
 Cubbage
 Cubbison
 Cubero
@@ -10953,22 +10928,6 @@ Czuba
 Czumak
 Czyz
 Czyzewski
-Cài
-D'Alembert
-D'Alfonso
-D'Amato
-D'Ambrosio
-D'Amelio
-D'Andrea
-D'Angelo
-D'Antoni
-D'Antonio
-D'Arcangelo
-D'Arcy
-D'Entremont
-D'Orleans
-D'Souza
-Da Costa
 DaCosta
 Dabb
 Dabbs
@@ -11112,7 +11071,6 @@ Daly
 Dalyell
 Dalzell
 Dalziel
-Dalí
 Damadian
 Daman
 Damas
@@ -11365,7 +11323,6 @@ Davisson
 Davitt
 Davlin
 Davtyan
-Davutoğlu
 Davy
 Davydov
 Davys
@@ -11403,32 +11360,6 @@ Daza
 Dazachacon
 Dazey
 De
-De Baca
-De Bruyn
-De Carlo
-De Entremont
-De Fonblanque
-De Groot
-De Jong
-De La Grange
-De La Hoya
-De La Warr
-De Lacey
-De Lagrange
-De Lesseps
-De Maria
-De Pass
-De Paula
-De Pauw
-De Santis
-De Smedt
-De Smet
-De Victoria
-De Vries
-De Winton
-De Witt
-De Young
-De'Ath
 DeAngelis
 DeAngelo
 DeArcos
@@ -11687,9 +11618,6 @@ Dejerine
 Dejesus
 Dejong
 Dekker
-Del Conte
-Del Duca
-Del Vecchio
 DelDuca
 DelFierro
 DelGreco
@@ -11732,7 +11660,6 @@ Delay
 Delbaugh
 Delbene
 Delbridge
-Delbrück
 Delcambre
 Delcamp
 Delcarpio
@@ -12121,11 +12048,6 @@ Dhillon
 Dhingra
 Dhumal
 Di
-Di Carlo
-Di Donato
-Di Giorgio
-Di Lorenzo
-Di Pietro
 DiAngelis
 DiBari
 DiBartolo
@@ -13210,7 +13132,6 @@ Dufort
 Dufour
 Dufrane
 Dufrene
-Dufrénoy
 Dufton
 Dufty
 Dugal
@@ -13967,7 +13888,6 @@ Ekserjyan
 Ekstrand
 Ekstrom
 Ekundayo
-El Moslawi
 Elahi
 Elam
 Elamin
@@ -14365,8 +14285,6 @@ Erdman
 Erdmann
 Erdnase
 Erdos
-Erdoğan
-Erdős
 Erekson
 Erfanian
 Ergle
@@ -14698,7 +14616,6 @@ Fabacher
 Fabela
 Fabella
 Faber
-Fabergé
 Fabian
 Fabio
 Fabre
@@ -14796,7 +14713,6 @@ Falcon
 Falcone
 Falconer
 Falconi
-Falcón
 Falder
 Faler
 Falero
@@ -16144,7 +16060,6 @@ Franzen
 Franzese
 Franzetti
 Franzone
-François
 Frappier
 Frary
 Frasca
@@ -17201,7 +17116,6 @@ Gawthorpe
 Gawthrop
 Gaxiola
 Gay
-Gay-Lussac
 Gayan
 Gayboy
 Gayden
@@ -17973,7 +17887,6 @@ Glymph
 Glyn
 Glynn
 Glynos
-Glénard
 Gmelch
 Gnagy
 Gnass
@@ -18467,7 +18380,6 @@ Gourlay
 Gourley
 Gournelos
 Gous
-Goutières
 Gouverneur
 Govan
 Gove
@@ -19363,8 +19275,6 @@ Gyllenhaal
 Gysin
 Gyton
 Gyurcsik
-Gödel
-Göktaş
 Haack
 Haacke
 Haacker
@@ -19730,7 +19640,6 @@ Hamman
 Hammann
 Hammans
 Hammar
-Hammarskjöld
 Hamme
 Hammell
 Hammen
@@ -20767,7 +20676,6 @@ Heltzel
 Helvarg
 Helvey
 Helvie
-Helvétius
 Helwig
 Helzer
 Hem
@@ -22271,11 +22179,9 @@ Hruby
 Hrusa
 Hrushevskyi
 Hruska
-Hruša
 Hryhoriv
 Hryshchyshyn
 Hrytsyshyn
-Hrůša
 Hsi
 Hsia
 Hsiao
@@ -22283,7 +22189,6 @@ Hsieh
 Hsiung
 Hsu
 Hsueh
-Hsü
 Htoo
 Hu
 Hua
@@ -22671,12 +22576,6 @@ Hyslop
 Hyson
 Hyun
 Hywel
-Háček
-Hémard
-Hübschmann
-Hühner
-H̓áust̓i
-I'Anson
 Ia
 Iacobescu
 Iacobucci
@@ -23259,7 +23158,6 @@ Janowiak
 Janowicz
 Janowski
 Jansch
-Janse van Rensburg
 Jansen
 Jansky
 Jansma
@@ -23334,7 +23232,6 @@ Jauch
 Jaudon
 Jauncey
 Jauregui
-Jaurès
 Jaussan
 Javaid
 Javed
@@ -23353,12 +23250,10 @@ Jaynes
 Jayo
 Jayroe
 Jaza
-Jaén
 Jeacock
 Jeaffreson
 Jeal
 Jean
-Jean-Pierre
 Jeanbaptiste
 Jeanes
 Jeanmarie
@@ -23996,7 +23891,6 @@ Kapur
 Kara
 Karadsheh
 Karadzic
-Karadžić
 Karaffa
 Karakasheva
 Karakashian
@@ -24355,7 +24249,6 @@ Keitt
 Keizer
 Keka
 Kekule
-Kekulé
 Kelaart
 Kelby
 Kelce
@@ -24968,7 +24861,6 @@ Kingsberry
 Kingsbury
 Kingscott
 Kingsford
-Kingsford Smith
 Kingsland
 Kingsley
 Kingsmill
@@ -26444,18 +26336,7 @@ Kyser
 Kyte
 Kyzar
 Kyzer
-Kähler
-Köppen
-Köttstorfer
-Küssmaul
-L'Heureux
 La
-La Cognata
-La Grange
-La Rose
-La Salle
-La Touche
-La Trobe
 LaBeouf
 LaCivita
 LaFayette
@@ -27272,7 +27153,6 @@ Lavalle
 Lavallee
 Lavalley
 Lavallie
-Lavallée
 Lavan
 Lavandera
 Lavater
@@ -27368,17 +27248,6 @@ Lazzara
 Lazzari
 Lbhalla
 Le
-Le Breton
-Le Corre
-Le Fanu
-Le Noble
-Le Pen
-Le Queux
-Le Roi
-Le Roy
-Le Sueur
-Le Tellier
-Le Verrier
 LeBaron
 LeBlanc
 LeCaptain
@@ -27760,7 +27629,6 @@ Lenne
 Lenning
 Lennon
 Lennox
-Lenné
 Leno
 Lenobel
 Lenoble
@@ -28150,7 +28018,6 @@ Lindbloom
 Linde
 Lindell
 Lindelof
-Lindelöf
 Lindeman
 Lindemann
 Lindemeyer
@@ -28411,7 +28278,6 @@ Llorente
 Llorico
 Lloyd
 Lo
-Lo Iacono
 LoConte
 LoPinto
 LoSasso
@@ -28567,7 +28433,6 @@ Lomaomvaya
 Lomas
 Lomatewama
 Lomatska
-Lomatuway'ma
 Lomawunu
 Lomax
 Lomayestewa
@@ -29214,15 +29079,6 @@ Lytwin
 Lytwyn
 Lyvers
 Lywood
-Lévy
-López
-Löffler
-Lù
-Lü
-Lüscher
-Lœffler
-M'Nair
-M'Naught
 MDonough
 Ma
 Maack
@@ -30341,7 +30197,6 @@ Marth
 Marthaler
 Martikyan
 Martin
-Martin del Campo
 Martinage
 Martindale
 Martineau
@@ -30371,7 +30226,6 @@ Martus
 Martusciello
 Martyn
 Martz
-Martí
 Maruca
 Marucci
 Maruko
@@ -30401,7 +30255,6 @@ Marzo
 Marzocchi
 Marzolf
 Marzullo
-Marçal
 Mascarenhas
 Mascari
 Mascaro
@@ -32641,7 +32494,6 @@ Minihane
 Mininger
 Minish
 Minissale
-Minié
 Minjares
 Minjarez
 Minkin
@@ -32824,7 +32676,6 @@ Mizzell
 Mkhitaryan
 Mkrtchyan
 Mladic
-Mladić
 Mnangagwa
 Mnuchin
 Mo
@@ -33455,7 +33306,6 @@ Mounsey
 Mount
 Mountain
 Mountbatten
-Mountbatten-Windsor
 Mountcastle
 Mountfield
 Mountford
@@ -33894,10 +33744,6 @@ Myszka
 Myton
 Mytton
 Myung
-Márquez
-Méliès
-Möbius
-Mössbauer
 Naab
 Naasz
 Naba
@@ -34846,7 +34692,6 @@ Nordberg
 Nordby
 Nordeen
 Norden
-Nordenskiöld
 Nordgren
 Nordhaus
 Nordine
@@ -35063,98 +34908,7 @@ Nymeyer
 Nyquist
 Nyro
 Nystrom
-Néel
 O
-O'Banion
-O'Bannon
-O'Bansawin
-O'Bar
-O'Barr
-O'Bear
-O'Beirne
-O'Berry
-O'Boyle
-O'Brian
-O'Brien
-O'Callaghan
-O'Casey
-O'Cawley
-O'Clery
-O'Connell
-O'Conner
-O'Connor
-O'Cullane
-O'Dare
-O'Dea
-O'Dell
-O'Docharty
-O'Doherty
-O'Donald
-O'Donnel
-O'Donnell
-O'Donoghue
-O'Donohue
-O'Donovan
-O'Dor
-O'Dowd
-O'Driscoll
-O'Dwyer
-O'Fallon
-O'Farrell
-O'Flaherty
-O'Flynn
-O'Gara
-O'Garro
-O'Gorman
-O'Grady
-O'Guin
-O'Guinn
-O'Hagan
-O'Halleran
-O'Halloran
-O'Halpin
-O'Hara
-O'Hare
-O'Harra
-O'Higgin
-O'Higgins
-O'Hurley
-O'Keefe
-O'Keeffe
-O'Kelly
-O'Kennedy
-O'Lear
-O'Leary
-O'Looney
-O'Loughlin
-O'Malley
-O'Mara
-O'Mary
-O'Meara
-O'Neal
-O'Neil
-O'Neill
-O'Quin
-O'Quinn
-O'Rafferty
-O'Reagan
-O'Ree
-O'Reilly
-O'Riley
-O'Riordan
-O'Rourke
-O'Ryan
-O'Shaughnessy
-O'Shea
-O'Sheridan
-O'Shields
-O'Such
-O'Sullivan
-O'Toole
-O'Ward
-O'Yeung
-O'Young
-O. Yeung
 Oades
 Oakenfold
 Oakes
@@ -35499,7 +35253,6 @@ Orbe
 Orbegoso
 Orbelian
 Orbison
-Orbán
 Orcel
 Orchanian
 Orchard
@@ -35641,7 +35394,6 @@ Ossman
 Ossoff
 Ossowski
 Ossun
-Ossé
 Ostanek
 Ostberg
 Oste
@@ -35787,7 +35539,6 @@ Ozimek
 Ozor
 Ozsu
 Ozuna
-P'eng
 Paar
 Pabon
 Pabst
@@ -37053,7 +36804,6 @@ Pezeshkian
 Pezza
 Pezzotta
 Pezzullo
-Peña
 Pfaff
 Pfahler
 Pfannenstiel
@@ -37274,7 +37024,6 @@ Pierotti
 Pierpoint
 Pierpont
 Pierre
-Pierre-Louis
 Pierro
 Piers
 Piersall
@@ -37700,7 +37449,6 @@ Plutynski
 Plyler
 Plymale
 Plympton
-Plücker
 Png
 Poag
 Poarch
@@ -37742,7 +37490,6 @@ Pohle
 Pohlman
 Pohlmann
 Poilievre
-Poincaré
 Poindexter
 Poinsett
 Point
@@ -38421,7 +38168,6 @@ Przhevalsky
 Przybyla
 Przybylski
 Przybysz
-Prévost
 Psaki
 Psinas
 Pstrokonski
@@ -38874,7 +38620,6 @@ Radillo
 Radin
 Radio
 Radisson
-Radić
 Radke
 Radle
 Radley
@@ -39361,7 +39106,6 @@ Raysor
 Raz
 Raza
 Razavi
-Razgatlıoğlu
 Razi
 Razo
 Razon
@@ -39908,7 +39652,6 @@ Rhyne
 Rhyner
 Rhynsburger
 Rhys
-Rhéal
 Ri
 Rials
 Riano
@@ -39985,7 +39728,6 @@ Ricks
 Rickson
 Rickwood
 Ricotta
-Ricœur
 Ridd
 Riddell
 Ridder
@@ -40718,7 +40460,6 @@ Rosenkrans
 Rosenkrantz
 Rosenkranz
 Rosenlund
-Rosenmüller
 Rosenow
 Rosenquist
 Rosensaft
@@ -40881,7 +40622,6 @@ Routley
 Routon
 Routson
 Routt
-Rouvière
 Roux
 Rove
 Rovner
@@ -40947,7 +40687,6 @@ Rozelle
 Rozema
 Rozen
 Rozier
-Rozière
 Roznowski
 Rozo
 Rozycki
@@ -41075,7 +40814,6 @@ Ruhlig
 Ruhlman
 Ruhlmann
 Ruhnke
-Ruidíaz
 Ruisch
 Ruiter
 Ruiz
@@ -41276,7 +41014,6 @@ Ryu
 Ryves
 Rzepski
 Rzeznik
-Röntgen
 Saad
 Saadat
 Saadeh
@@ -41432,9 +41169,6 @@ Saine
 Saini
 Sainsbury
 Saint
-Saint Clare
-Saint James
-Saint Onge
 Saintil
 Saintonge
 Saintsbury
@@ -41648,7 +41382,6 @@ Samuels
 Samuelson
 Samuelsson
 Samways
-San Juan
 Sana
 Sanabia
 Sanabria
@@ -41959,7 +41692,6 @@ Sautter
 Sauvage
 Sauvageau
 Sauve
-Sauvé
 Savage
 Savala
 Savant
@@ -42327,7 +42059,6 @@ Schlotterbeck
 Schlotz
 Schlueter
 Schluter
-Schläfli
 Schmahl
 Schmaker
 Schmale
@@ -42502,7 +42233,6 @@ Schrumpf
 Schrupp
 Schrute
 Schryver
-Schrödinger
 Schub
 Schubert
 Schubin
@@ -42619,9 +42349,6 @@ Schwing
 Schwinn
 Schwitalla
 Schwoerer
-Schönhage
-Schönhardt
-Schütz
 Sciacca
 Scialabba
 Sciandra
@@ -43943,7 +43670,6 @@ Siew
 Siewert
 Siewiorek
 Siex
-Sieyès
 Sifford
 Sifton
 Sifuentez
@@ -44734,8 +44460,6 @@ Soltys
 Solum
 Solvay
 Solzhenitsyn
-Solás
-Solås
 Som
 Somarriba
 Somer
@@ -45253,14 +44977,6 @@ Srivastava
 Sroka
 Sroufe
 Srour
-St Barbe
-St Clair
-St. Andre
-St. Clair
-St. Jacques
-St. James
-St. John
-St. Leger
 Staab
 Staal
 Stabenow
@@ -46744,7 +46460,6 @@ Sze
 Szekely
 Szeles
 Szeliga
-Szemerényi
 Szenberg
 Szeto
 Szewczuk
@@ -46767,9 +46482,6 @@ Szymanowski
 Szymanska
 Szymanski
 Szymczak
-Sánchez
-Sénarmont
-T'ien
 Taaffe
 Tabackman
 Tabak
@@ -47129,7 +46841,6 @@ Tawil
 Tawk
 Tawney
 Tawni
-Tawákwaptiwa
 Taxin
 Tay
 Tayag
@@ -47290,8 +47001,6 @@ Teoh
 Tep
 Tepe
 Tepper
-Ter Bush
-Ter-Petrosyan
 Terada
 Teramoto
 Teran
@@ -48160,7 +47869,6 @@ Torkelson
 Torlakian
 Torma
 Tormey
-Tormé
 Tornabene
 Tornatore
 Torno
@@ -48247,7 +47955,6 @@ Tourangeau
 Touray
 Toure
 Tourje
-Tourjé
 Tournay
 Tourret
 Tourville
@@ -48700,9 +48407,6 @@ Tryon
 Trzaskowski
 Trzcinski
 Trzeciak
-Trépanier
-Ts'ai
-Ts'ien
 Tsai
 Tsan
 Tsang
@@ -48957,7 +48661,6 @@ Twiss
 Twist
 Twitchell
 Twitty
-Two Rivers
 Twohig
 Twombly
 Twomey
@@ -49004,7 +48707,6 @@ Tyzack
 Tzetzes
 Tzougros
 Tzul
-Tömösváry
 Ubalde
 Ubaldo
 Ubben
@@ -49331,7 +49033,6 @@ Vallin
 Vallone
 Vallot
 Vallow
-Vallée
 Valmond
 Valmont
 Valois
@@ -49346,51 +49047,6 @@ Valvano
 Valverde
 Valvo
 Vamplew
-Van Allen
-Van Alstyne
-Van Amburg
-Van Blarcom
-Van Buren
-Van Camp
-Van Cleef
-Van Cott
-Van De Zande
-Van Den Berghe
-Van Devender
-Van Dievoet
-Van Eaton
-Van Etten
-Van Gelder
-Van Gemert
-Van Halen
-Van Hecke
-Van Hoesen
-Van Horn
-Van Ingen
-Van Kleeck
-Van Kouwenberg
-Van Lanen
-Van Loan
-Van Maanen
-Van Metre
-Van Nortwick
-Van Peebles
-Van Peel
-Van Putten
-Van Reenen
-Van Rossum
-Van Ryn
-Van Schaick
-Van Sciver
-Van Skiver
-Van Tilburg
-Van Tol
-Van Veen
-Van Wart
-Van Wie
-Van Zandt
-Van de Water
-Van der Valk
 Vana
 Vanacker
 Vanacore
@@ -50156,7 +49812,6 @@ Vizard
 Vizcaino
 Vizcarra
 Vizetelly
-Viñales
 Vlachos
 Vladimiroff
 Vladimirov
@@ -50235,9 +49890,6 @@ Voluck
 Volynec
 Volynets
 Volz
-Von Ruden
-Von Seggern
-Von Spreckelsen
 VonRueden
 Vona
 Vonbargen
@@ -50455,7 +50107,6 @@ Walczyk
 Waldchen
 Waldegrave
 Walden
-Waldenström
 Walder
 Waldie
 Waldiger
@@ -50499,7 +50150,6 @@ Walkenhorst
 Walker
 Walkes
 Walkey
-Walking Bear
 Walkins
 Walkinshaw
 Walklate
@@ -50812,7 +50462,6 @@ Wayre
 Wayt
 Wayte
 Wazir
-Wałęsa
 Weakland
 Weakley
 Weale
@@ -50995,7 +50644,6 @@ Weisz
 Weitz
 Weitzel
 Weitzman
-Weizsäcker
 Welbeck
 Welborn
 Welbourn
@@ -51328,9 +50976,6 @@ Whitcomb
 Whitcombe
 Whitcraft
 White
-White Bear
-White Eagle
-White Hawk
 Whiteaker
 Whitechurch
 Whitecotton
@@ -51477,7 +51122,6 @@ Widlar
 Widman
 Widmann
 Widmannstetter
-Widmanstätten
 Widmayer
 Widmer
 Widnall
@@ -52833,7 +52477,6 @@ Yussuf
 Yusupov
 Yutzy
 Yzaguirre
-Yıldırım
 Zaba
 Zabala
 Zaballos
@@ -52897,7 +52540,6 @@ Zajicek
 Zajkowski
 Zajonc
 Zajontz
-Zając
 Zakarian
 Zaki
 Zakrocki
@@ -53349,76 +52991,12 @@ Zyskowski
 Zytkow
 Zyuganov
 Zywicki
-al Kanadi
-al-Kanadi
-al-Moslawi
 alKanadi
-d'Amour
-d'Anvers
-d'Entremont
-da Costa
 daCosta
-de Bellaigue
-de Blasio
-de Boer
-de Bourg
-de Brienne
-de Broglie
-de Bryan
-de Burgh
-de Burgo
-de Búrca
-de Entremont
-de Grasse
-de Groot
-de Havilland
-de Jong
-de Jongh
-de Kalb
-de Klerk
-de Lesseps
-de Mauny
-de Rozier
-de Rueda
-de Sanger
-de Solenni
-de Souza
-de Stafford
-de Villiers
-de Vries
-de Young
-de la Mare
-de la Poer
-de la Pole
-de la Tourette
-de los Santos
 dePlessis
-del Duca
 delDuca
 diGriz
-du Maurier
-du Plessis
 ffooks
 fforde
 ffoulkes
 ffrench
-van Beuren
-van Gulik
-van Halen
-van Heijst
-van Helsdingen
-van Rensburg
-van den Heever
-van der Sloot
-van der Vegte
-van der Waals
-von Daniken
-von Deventer
-von Eschscholtz
-von Neumann
-von Willebrand
-von Ziegesar
-von der Heydt
-Úst̓i
-Čech
-Ōsaki
