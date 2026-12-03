@@ -2,7 +2,7 @@
 // adjectives.txt and surnames.txt next to this script.
 // Only spellings of two or more letters A-Z are kept, with no capital after the first letter.
 // Capitalised spellings the dump tags as a demonym or nationality are left out.
-// An adjective listed both as green and Green is kept once, as green.
+// A word listed both as green and Green is kept once, as green.
 // Run: bun list-builder/build.mjs
 import{createReadStream,createWriteStream,existsSync,writeFileSync}from'fs'
 import{createGunzip}from'zlib'
@@ -41,7 +41,7 @@ for await(const l of createInterface({input:createReadStream(dump).pipe(createGu
   if(w[0]<'a'&&cats.some(isDemonym))demonyms.add(w)
 }
 
-for(const w of[...adjectives])if(w[0]<'a'&&adjectives.has(w[0].toLowerCase()+w.slice(1)))adjectives.delete(w)
+for(const s of[adjectives,surnames])for(const w of[...s])if(w[0]<'a'&&s.has(w[0].toLowerCase()+w.slice(1)))s.delete(w)
 
 for(const[f,s]of Object.entries({adjectives,surnames})){
   const ws=[...s].filter(w=>!demonyms.has(w)).sort()
