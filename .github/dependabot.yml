@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: bun
+    directories:
+      - "/pkg/npm"
+    schedule:
+      interval: cron
+      cronjob: "17 9 1,15 * *"
+    cooldown:
+      default-days: 14
+    groups:
+      bun-patch:
+        update-types:
+          - patch
