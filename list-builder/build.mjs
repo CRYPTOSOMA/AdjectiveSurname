@@ -1,6 +1,7 @@
 // Downloads the English Wiktionary dump from the WordHashX release, then writes
 // adjectives.txt and surnames.txt next to this script.
 // Only spellings of two or more letters A-Z are kept, with no capital after the first letter.
+// Spellings that contain pedo or paedo are left out.
 // Capitalised spellings the dump tags as a demonym or nationality are left out.
 // Every word then gets a capital first letter and each list is deduplicated, so green and Green are one word.
 // Run: bun list-builder/build.mjs
@@ -33,7 +34,7 @@ const adjectives=new Set,surnames=new Set,demonyms=new Set
 
 for await(const l of createInterface({input:createReadStream(dump).pipe(createGunzip())})){
   const e=JSON.parse(l),w=e.word
-  if(!/^[A-Za-z][a-z]+$/.test(w))continue
+  if(!/^[A-Za-z][a-z]+$/.test(w)||/pa?edo/i.test(w))continue
   const cats=[e,...e.senses||[]].flatMap(o=>o.categories||[]).map(c=>c.name??c)
   if(e.pos=='adj')adjectives.add(w)
   if(cats.some(isSurname))surnames.add(w)

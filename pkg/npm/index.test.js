@@ -43,8 +43,8 @@ test('the lists hold unique Capitalised words',()=>{
 })
 
 test('known names',()=>{
-  expect(adjectiveSurname('hash')).toBe('LoftedDudding')
-  expect(adjectiveSurname('')).toBe('AsteroseismicalMunnerlyn')
-  expect(adjectiveSurname('abc')).toBe('ImmartialSmeltz')
-  expect(adjectiveSurname(new TextEncoder().encode('hash'))).toBe('LoftedDudding')
+  expect(adjectiveSurname('hash')).toBe('MultivenueGansser')
+  expect(adjectiveSurname('')).toBe('AuricledFroome')
+  expect(adjectiveSurname('abc')).toBe('InhalantTiedeman')
+  expect(adjectiveSurname(new TextEncoder().encode('hash'))).toBe('MultivenueGansser')
 })
