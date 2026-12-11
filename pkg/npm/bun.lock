@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "tbd",
+      "name": "adjectivesurname",
       "dependencies": {
         "speckhashx": "1.3.1",
       },

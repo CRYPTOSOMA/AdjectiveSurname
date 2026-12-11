@@ -1,0 +1,15 @@
+The code in this repository and in the adjectivesurname npm package is CC0 1.0: see LICENSE.
+The word lists are not. They are listed here with their source and license.
+
+Word lists
+----------
+
+Files:   list-builder/adjectives.txt and list-builder/surnames.txt in the repository,
+         lists.js in the npm package
+Source:  Wiktionary (https://en.wiktionary.org/), by its contributors, through the English
+         dump of 2026-10-30 from kaikki.org (https://kaikki.org/dictionary/English/),
+         made with wiktextract (https://github.com/tatuylonen/wiktextract)
+Changes: only the spellings of adjectives and surnames are kept, then filtered, capitalised
+         and deduplicated by the rules at the top of list-builder/build.mjs
+License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) and the
+         GFDL (https://www.gnu.org/licenses/fdl-1.3.html). The lists stay under these terms.
