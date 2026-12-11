@@ -15063,6 +15063,10 @@ Fewkes
 Fey
 Feynman
 Ffitch
+Ffooks
+Fforde
+Ffoulkes
+Ffrench
 Fiacco
 Fiallo
 Fibonacci
@@ -51619,7 +51623,3 @@ Zyskowski
 Zytkow
 Zyuganov
 Zywicki
-ffooks
-fforde
-ffoulkes
-ffrench
