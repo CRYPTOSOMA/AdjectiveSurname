@@ -50,7 +50,7 @@ A word's line number is its index in the hash, so a change to a list changes the
 
 The dump is `kaikki.org-dictionary-English.jsonl.gz` from [kaikki.org](https://kaikki.org/dictionary/English/),
 made with [wiktextract](https://github.com/tatuylonen/wiktextract). The script reads it from the repo root,
-downloads it from the WordHashX `dump-2026-10-30` release when it is not there, and checks its SHA-256,
+downloads it from the [WiktionaryDump](https://github.com/CRYPTOSOMA/WiktionaryDump) `dump-2026-10-30` release when it is not there, and checks its SHA-256,
 `4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99`.
 
 ## Run

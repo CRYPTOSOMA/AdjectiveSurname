@@ -1,4 +1,4 @@
-// Downloads the English Wiktionary dump from the WordHashX release, then writes
+// Downloads the English Wiktionary dump from the WiktionaryDump release, then writes
 // adjectives.txt and surnames.txt next to this script.
 // Only spellings of two or more letters A-Z are kept, with no capital after the first letter.
 // Spellings that contain pedo or paedo are left out.
@@ -14,7 +14,7 @@ import{Readable}from'stream'
 
 const dir=import.meta.dirname
 const name='kaikki.org-dictionary-English.jsonl.gz'
-const url=`https://github.com/CRYPTOSOMA/WordHashX/releases/download/dump-2026-10-30/${name}`
+const url=`https://github.com/CRYPTOSOMA/WiktionaryDump/releases/download/dump-2026-10-30/${name}`
 const sha='4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99'
 const dump=`${dir}/../${name}`
 
